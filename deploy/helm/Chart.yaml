@@ -2,8 +2,8 @@ apiVersion: v2
 name: traefik-gateway
 description: Helm wrapper chart overriding Docker Hardened Images (DHI) Traefik Kubernetes Gateway API controller
 type: application
-version: 0.2.1
-appVersion: "0.2.1"
+version: 0.3.0
+appVersion: "0.3.0"
 dependencies:
   - name: traefik-chart
     alias: traefik
